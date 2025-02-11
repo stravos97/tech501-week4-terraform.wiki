@@ -110,6 +110,11 @@ Terraform supports managing multiple environments in a structured, consistent wa
 
 _This multi‑environment support is one reason why organizations widely adopt Terraform._
 
+Eviromental variable is checked first
+then checked at terraform variable 
+then an IAM role variable is checked
+
+
 ---
 
 ## In Summary
