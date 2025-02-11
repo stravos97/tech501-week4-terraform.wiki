@@ -3,6 +3,12 @@
 ## Introduction
 This guide will walk you through creating and configuring AWS security groups and EC2 instances using Terraform. We'll cover security group creation, EC2 instance configuration, and important Infrastructure as Code concepts.
 
+### Prerequisites
+- AWS account configured
+- Terraform installed
+- AWS CLI configured with appropriate credentials
+- Basic understanding of AWS services
+
 ## Architecture Overview
 
 ### How Terraform Works with AWS
@@ -99,17 +105,6 @@ This architecture ensures:
 - Consistent state tracking
 - Secure and controlled AWS resource management
 
-# Creating AWS Security Groups and EC2 Instances with Terraform
-
-## Introduction
-This guide will walk you through creating and configuring AWS security groups and EC2 instances using Terraform. We'll cover security group creation, EC2 instance configuration, and important Infrastructure as Code concepts.
-
-### Prerequisites
-- AWS account configured
-- Terraform installed
-- AWS CLI configured with appropriate credentials
-- Basic understanding of AWS services
-
 ## Security Group Configuration
 
 ### Creating the Security Group
@@ -148,7 +143,7 @@ data "aws_vpc" "default" {
 
 ```hcl
 resource "aws_security_group" "app_sg" {
-  name        = "tech257-firstname-tf-allow-port-22-3000-80"
+  name        = "tech501-firstname-tf-allow-port-22-3000-80"
   description = "Security group allowing ports 22, 3000, and 80"
   vpc_id      = data.aws_vpc.default.id
 
@@ -188,7 +183,7 @@ resource "aws_security_group" "app_sg" {
   }
 
   tags = {
-    Name = "tech257-firstname-tf-allow-port-22-3000-80"
+    Name = "tech501-firstname-tf-allow-port-22-3000-80"
   }
 }
 ```
@@ -380,3 +375,6 @@ The choice between push and pull depends on your needs:
 3. Use state locking to prevent concurrent modifications
 4. Regularly backup state files
 5. Use workspaces for managing multiple environments
+
+## Conclusion
+Understanding security groups, EC2 configuration, and Infrastructure as Code concepts is crucial for effective infrastructure management with Terraform. The push configuration model used by Terraform provides a robust and efficient way to manage cloud infrastructure, while proper state management ensures reliable and consistent deployments.
