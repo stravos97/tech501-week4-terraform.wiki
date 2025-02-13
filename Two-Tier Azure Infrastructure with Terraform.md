@@ -25,6 +25,7 @@ The infrastructure is divided into the following tiers:
 
 ![](images/IMG-131303-1.png)
   
+  ![](images/IMG-131330.png)
 ## Prerequisites
 
 Ensure you have the following before proceeding:
