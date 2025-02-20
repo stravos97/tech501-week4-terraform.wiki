@@ -278,8 +278,6 @@ This section details the exact steps taken to implement the two-tier application
 
 - Inbound:
 
-- Port 22 (SSH)
-
 - Port 80 (HTTP)
 
 - Port 3000 (Node.js app)
@@ -291,8 +289,6 @@ This section details the exact steps taken to implement the two-tier application
 # Database Security Group Rules
 
 - Inbound:
-
-- Port 22 (SSH)
 
 - Port 27017 (MongoDB) from App Security Group
 
